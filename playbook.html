@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GEO 作战手册：建站复盘、优先级路线图与数据指标体系 · GEO 学习志</title>
+<meta name="description" content="把从零建站到 GEO 优化的全过程沉淀成可执行体系：建站全过程复盘、按 P0-P3 优先级排列的优化路线图、可直接粘贴的方案分册（SOP），以及衡量收录与 AI 引用效果的完整数据指标体系。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://lishizhong94-beep.github.io/geo-blog/playbook.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GEO 学习志">
+<meta property="og:title" content="GEO 作战手册：建站复盘、优先级路线图与数据指标体系">
+<meta property="og:description" content="建站复盘、P0-P3 优先级路线图、可粘贴 SOP 方案分册与数据指标体系，照着逐项推进。">
+<meta property="og:url" content="https://lishizhong94-beep.github.io/geo-blog/playbook.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f766e'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "GEO 优化优先级路线图",
+  "description": "从可抓取性地基，到让 AI 读懂、让 AI 采信，再到监测迭代的四阶段 GEO 优化流程。",
+  "totalTime": "P8W",
+  "step": [
+    { "@type": "HowToStep", "position": 1, "name": "P0 地基与可抓取性", "text": "站点上线、HTTPS、robots、sitemap、GSC/Bing 验证与提交。" },
+    { "@type": "HowToStep", "position": 2, "name": "P1 让 AI 读懂", "text": "实体与 E-E-A-T 信号、结构化数据、语义化分块、内部链接。" },
+    { "@type": "HowToStep", "position": 3, "name": "P2 让 AI 采信", "text": "段首先答、数据与权威引用、主题集群、高引用资产。" },
+    { "@type": "HowToStep", "position": 4, "name": "P3 监测与迭代", "text": "指标看板、周复盘、对照实验、IndexNow 主动推送。" }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><span class="mark">G</span>GEO 学习志</a>
+    <nav class="nav-links">
+      <a href="index.html">首页</a>
+      <a href="notes.html">学习笔记</a>
+      <a href="playbook.html" class="active">作战手册</a>
+      <a href="index.html#about">关于</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="pb-hero">
+    <div class="wrap">
+      <p class="eyebrow">GEO Playbook</p>
+      <h1>GEO 作战手册</h1>
+      <p>把“从零建站到 GEO 优化”的全过程沉淀成一套可执行体系：建站复盘、按优先级排列的路线图、可直接粘贴的方案分册（SOP），以及衡量效果的数据指标体系。</p>
+      <p>用法：按 P0 → P3 顺序推进，每完成一项就对照该册的“完成标准”打勾，每周用末尾的指标体系复盘一次。</p>
+      <nav class="toc">
+        <h4>本页导航</h4>
+        <ol>
+          <li><a href="#review">① 建站全过程复盘</a></li>
+          <li><a href="#roadmap">② GEO 优化优先级路线图</a></li>
+          <li><a href="#p0">③ P0 地基与可抓取性</a></li>
+          <li><a href="#p1">④ P1 让 AI 读懂</a></li>
+          <li><a href="#p2">⑤ P2 让 AI 采信</a></li>
+          <li><a href="#p3">⑥ P3 监测与迭代</a></li>
+          <li><a href="#metrics">⑦ 数据指标体系</a></li>
+          <li><a href="#rhythm">⑧ 推进与复盘节奏</a></li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ① 建站复盘 -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><h2 id="review">① 建站全过程复盘</h2></div>
+      <ul class="timeline">
+        <li>
+          <span class="tl-date">2026-10-31 · 定方向</span>
+          <h4>确定网站类型：GEO 学习博客</h4>
+          <p>核心判断——最能学好 GEO 的网站就是讲 GEO 的网站，用“讲 GEO 的网站”来练 GEO。</p>
+        </li>
+        <li>
+          <span class="tl-date">2026-10-31 · 搭骨架</span>
+          <h4>生成可运行的静态站点</h4>
+          <p>语义化 HTML、JSON-LD 结构化数据、完整 TDK 与 Open Graph、内联 favicon、响应式样式，并附 llms.txt。</p>
+        </li>
+        <li>
+          <span class="tl-date">2026-10-31 · 补技术文件</span>
+          <h4>sitemap.xml 与 robots.txt</h4>
+          <p>补齐站点地图并在 robots 中启用 Sitemap 入口，写部署指南。</p>
+        </li>
+        <li>
+          <span class="tl-date">2026-10-31 · 上线</span>
+          <h4>GitHub Pages 部署成功</h4>
+          <p>创建仓库、分批上传文件、在 Settings→Pages 选择 main 分支，确认首页与全部文件可公开访问。</p>
+        </li>
+        <li>
+          <span class="tl-date">2026-10-31 · 提交收录</span>
+          <h4>GSC 与 Bing 完成验证、提交 sitemap</h4>
+          <p>用“网址前缀”资源 + HTML meta 完成所有权验证；Bing 从 GSC 一键导入，免重复验证。</p>
+        </li>
+        <li>
+          <span class="tl-date">2026-12-02 · 统一地址</h4>
+          <h4>替换全部占位域名、补 favicon.svg</h4>
+          <p>canonical、OG、JSON-LD、llms.txt 全部指向真实网址，并修复结构化数据里的 publisher logo 路径。</p>
+        </li>
+        <li>
+          <span class="tl-date">2026-12-02 · 成体系</span>
+          <h4>上线 GEO 作战手册（本页）</h4>
+          <p>把过程、路线图、方案分册与指标体系系统化，进入持续迭代阶段。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ② 路线图 -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><h2 id="roadmap">② GEO 优化优先级路线图</h2></div>
+      <div class="roadmap">
+        <div class="rm-card">
+          <span class="badge p0">P0</span>
+          <div class="rm-body">
+            <h4>地基与可抓取性</h4>
+            <p>让站点能被搜索引擎和 AI 爬虫抓取、识别：HTTPS、robots、sitemap、GSC/Bing 验证。</p>
+          </div>
+          <div class="rm-meta"><span class="status st-done">已完成</span><br>见效：即时<br><a href="#p0">查看方案 ↓</a></div>
+        </div>
+        <div class="rm-card">
+          <span class="badge p1">P1</span>
+          <div class="rm-body">
+            <h4>让 AI 读懂（技术 GEO）</h4>
+            <p>明确“你是谁、讲什么”：实体与 E-E-A-T、结构化数据、语义化分块、内部链接。</p>
+          </div>
+          <div class="rm-meta"><span class="status st-doing">进行中</span><br>见效：2-4 周<br><a href="#p1">查看方案 ↓</a></div>
+        </div>
+        <div class="rm-card">
+          <span class="badge p2">P2</span>
+          <div class="rm-body">
+            <h4>让 AI 采信（内容权威）</h4>
+            <p>让内容成为可被直接引用的答案：段首先答、数据与权威来源、主题集群、高引用资产。</p>
+          </div>
+          <div class="rm-meta"><span class="status st-todo">待开始</span><br>见效：4-8 周<br><a href="#p2">查看方案 ↓</a></div>
+        </div>
+        <div class="rm-card">
+          <span class="badge p3">P3</span>
+          <div class="rm-body">
+            <h4>监测与迭代（闭环）</h4>
+            <p>用指标看板和对照实验验证效果，用 IndexNow 主动推送，持续更新淘汰内容。</p>
+          </div>
+          <div class="rm-meta"><span class="status st-todo">待开始</span><br>见效：持续<br><a href="#p3">查看方案 ↓</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ③ P0 SOP -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><h2>③-⑥ 分优先级方案分册（SOP）</h2></div>
+
+      <article class="sop" id="p0">
+        <div class="sop-head"><span class="badge p0">P0</span><h3>地基与可抓取性</h3><span class="status st-done">已完成</span></div>
+        <p class="goal">目标：保证站点公开可访问、能被爬虫抓取，且已主动告知 Google / Bing 站点存在。这是后续一切优化的前提。</p>
+        <ul class="checklist">
+          <li>启用 HTTPS，确认首页与所有页面可正常访问（GitHub Pages 默认 HTTPS）</li>
+          <li>配置 robots.txt：允许全站抓取并声明 Sitemap 地址</li>
+          <li>生成并提交 sitemap.xml，URL 使用真实绝对地址</li>
+          <li>GSC 用“网址前缀”添加资源，通过 HTML meta 完成所有权验证</li>
+          <li>Bing Webmaster 添加站点（可从 GSC 导入），确认 sitemap 已进入处理</li>
+        </ul>
+        <p>可粘贴模板（robots.txt 核心段）：</p>
+        <div class="copy-block">User-agent: *
+Allow: /
+
+Sitemap: https://lishizhong94-beep.github.io/geo-blog/sitemap.xml</div>
+        <p>可粘贴模板（GSC 验证 meta，放在首页 &lt;head&gt; 内，验证后勿删）：</p>
+        <div class="copy-block">&lt;meta name="google-site-verification" content="你的验证字符串" /&gt;</div>
+        <div class="dod"><b>完成标准（DoD）</b>
+          <ul>
+            <li>GSC 显示“已自动完成所有权验证”，sitemap 已成功提交</li>
+            <li>Bing 站点添加成功、sitemap 状态为已导入/处理中、0 错误</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- P1 SOP -->
+      <article class="sop" id="p1">
+        <div class="sop-head"><span class="badge p1">P1</span><h3>让 AI 读懂（技术 GEO）</h3><span class="status st-doing">进行中</span></div>
+        <p class="goal">目标：让 AI 准确理解“你是谁、页面讲什么、内容之间什么关系”，把实体和结构信号显式告诉模型，降低被误判的概率。</p>
+        <ul class="checklist">
+          <li>完善“关于/作者”实体：身份、经验背景、专业领域，建立可信的 E-E-A-T 信号</li>
+          <li>每篇文章配 Article 结构化数据；含问答的页面加 FAQPage，教程类加 HowTo</li>
+          <li>全站配置面包屑 BreadcrumbList，列表页用 ItemList</li>
+          <li>每个页面仅一个 H1，H2/H3 按逻辑嵌套，标题本身能概括内容</li>
+          <li>正文按主题切分为可独立理解的内容块，每块聚焦一个问题</li>
+          <li>完善 llms.txt：列清主要页面、核心主题与页面用途</li>
+          <li>优化内部链接：相关文章互链，锚文本使用描述性关键词而非“点击这里”</li>
+        </ul>
+        <p>可粘贴模板（FAQPage JSON-LD）：</p>
+        <div class="copy-block">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "这里放用户的问题？",
+      "acceptedAnswer": { "@type": "Answer", "text": "这里放可直接摘取的简短答案。" }
+    }
+  ]
+}</div>
+        <p>可粘贴模板（HowTo JSON-LD 骨架）：</p>
+        <div class="copy-block">{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "教程标题",
+  "step": [
+    { "@type": "HowToStep", "position": 1, "name": "步骤名", "text": "该步骤要做什么。" }
+  ]
+}</div>
+        <div class="dod"><b>完成标准（DoD）</b>
+          <ul>
+            <li>用结构化数据校验工具检测，所有 JSON-LD 无报错、字段完整</li>
+            <li>任意页面可通过面包屑和内部链接回到首页与相关内容，llms.txt 与实际页面一致</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- P2 SOP -->
+      <article class="sop" id="p2">
+        <div class="sop-head"><span class="badge p2">P2</span><h3>让 AI 采信（内容权威）</h3><span class="status st-todo">待开始</span></div>
+        <p class="goal">目标：让内容成为 AI 愿意直接摘取并标注来源的高可信答案。模型偏好结论清晰、有数据、有出处、信息密度高的内容。</p>
+        <ul class="checklist">
+          <li>段首先答：每个段落/小节第一句先给结论，再展开解释</li>
+          <li>把“显著、大幅”等模糊表述改成具体数字，并标注权威来源与可点击原始链接</li>
+          <li>搭建主题集群：1 个支柱页 + 多篇细分簇文章，簇文章内链回支柱页</li>
+          <li>制作高引用资产：定义表、清单、统计数据、对比表、流程图</li>
+          <li>内容覆盖用户真实提问，包含长尾问句与具体场景</li>
+          <li>争取权威站点、行业媒体的提及与外链，提升被引用概率</li>
+        </ul>
+        <p>可粘贴模板（答案块写作结构）：</p>
+        <div class="copy-block">【一句话结论】先给最直接的答案。
+【数据支撑】关键数字 + 口径（如：同比增长 34%，来源：XX 报告 2026）。
+【来源】附原始链接，便于核验。
+【展开】再补充背景、条件与注意事项。</div>
+        <p>可粘贴模板（权威引用标注格式）：</p>
+        <div class="copy-block">据&lt;a href="原始来源链接"&gt;来源名称（年份）&lt;/a&gt;数据，……（具体数字与口径）。</div>
+        <div class="dod"><b>完成标准（DoD）</b>
+          <ul>
+            <li>核心文章均有结论先行、具体数据与可核验来源，无空泛表述</li>
+            <li>每个主题形成“支柱页 + 簇文章 + 互链”的完整集群</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- P3 SOP -->
+      <article class="sop" id="p3">
+        <div class="sop-head"><span class="badge p3">P3</span><h3>监测与迭代（闭环）</h3><span class="status st-todo">待开始</span></div>
+        <p class="goal">目标：把优化变成可验证的实验，而不是凭感觉。用固定指标和单一变量，确认每个动作是否真的有效。</p>
+        <ul class="checklist">
+          <li>搭建指标记录看板（见下一节），固定每周同一时间记录</li>
+          <li>每周做 GSC 效果复盘：按查询和页面看展示、点击、CTR、排名变化</li>
+          <li>每次优化只改一个变量，记录改前/改后基线，设置观察期</li>
+          <li>新增或更新页面后用 IndexNow 主动推送 URL，加速抓取</li>
+          <li>用固定问题集或 GEO 工具定期抽查 AI 提及与引用情况</li>
+          <li>按数据反馈更新、合并或淘汰低效内容</li>
+        </ul>
+        <p>可粘贴模板（对照实验记录）：</p>
+        <div class="copy-block">页面：____　优化日期：____　假设：____
+单一变量：____（如仅改 H2 为问句）
+改前基线：展示__ / 点击__ / 排名__ / AI 引用__
+观察期：4 周　改后结果：____　结论：有效/无效/待观察</div>
+        <p>IndexNow 推送要点：向 IndexNow 接口提交“已变更 URL + 密钥文件”，即可主动通知 Bing 等支持的搜索引擎立即抓取，无需等待定期抓取。</p>
+        <div class="dod"><b>完成标准（DoD）</b>
+          <ul>
+            <li>看板连续记录无断档，每项优化都有可追溯的对照结果</li>
+            <li>新/改 URL 均有主动推送记录，月度有内容取舍决策</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ⑦ 指标体系 -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><h2 id="metrics">⑦ 数据指标体系</h2></div>
+      <p>指标分四层，从“有没有被抓取”到“有没有被 AI 引用”逐层递进。建议全部用真实绝对口径，固定每周记录、按月对比。</p>
+
+      <div class="layer-caption"><span class="badge p0">A</span><h4>抓取与索引层 —— 解决“能不能被找到”</h4></div>
+      <table class="article metric-table">
+        <thead><tr><th style="width:22%">指标</th><th style="width:34%">定义 / 口径</th><th style="width:24%">数据源工具</th><th style="width:20%">频率 / 看什么</th></tr></thead>
+        <tbody>
+          <tr><td>已索引页面数</td><td>被 Google 收录的页面数量</td><td>GSC「网页」索引报告</td><td>每周；是否随发布增长</td></tr>
+          <tr><td>Sitemap 状态</td><td>提交的 sitemap 能否成功读取</td><td>GSC / Bing「站点地图」</td><td>每周；是否报错</td></tr>
+          <tr><td>抓取请求与异常</td><td>爬虫抓取次数、响应码与异常</td><td>GSC 设置-统计信息</td><td>每月；4xx/5xx 趋势</td></tr>
+          <tr><td>可抓取性</td><td>页面对爬虫是否开放、无 noindex 误封</td><td>GSC 网址检查 / robots 测试</td><td>每次发布；测试上线 URL</td></tr>
+        </tbody>
+      </table>
+
+      <div class="layer-caption"><span class="badge p1">B</span><h4>传统搜索层 —— 解决“传统搜索表现如何”</h4></div>
+      <table class="article metric-table">
+        <thead><tr><th style="width:22%">指标</th><th style="width:34%">定义 / 口径</th><th style="width:24%">数据源工具</th><th style="width:20%">频率 / 看什么</th></tr></thead>
+        <tbody>
+          <tr><td>展示量 Impressions</td><td>页面在搜索结果中出现的次数</td><td>GSC 效果报告</td><td>每周；环比增减</td></tr>
+          <tr><td>点击 Clicks</td><td>从搜索结果点进站点的次数</td><td>GSC 效果报告</td><td>每周；流量入口</td></tr>
+          <tr><td>点击率 CTR</td><td>点击 ÷ 展示，衡量标题/摘要吸引力</td><td>GSC（按查询/页面）</td><td>每周；低于基准则优化标题</td></tr>
+          <tr><td>平均排名 Position</td><td>页面在相关查询下的平均位置</td><td>GSC 效果报告</td><td>每周；是否持续上升</td></tr>
+        </tbody>
+      </table>
+
+      <div class="layer-caption"><span class="badge p2">C</span><h4>GEO / AI 层 —— 解决“有没有被 AI 引用”（核心差异指标）</h4></div>
+      <table class="article metric-table">
+        <thead><tr><th style="width:22%">指标</th><th style="width:34%">定义 / 口径</th><th style="width:24%">数据源工具</th><th style="width:20%">频率 / 看什么</th></tr></thead>
+        <tbody>
+          <tr><td>AI 提及次数</td><td>品牌/站点在 AI 答案中被提到的次数</td><td>固定问题集人工跑或 GEO 工具</td><td>每周；覆盖面</td></tr>
+          <tr><td>AI 引用次数</td><td>答案中标注本站为来源/含本站链接的次数</td><td>同上，逐题记录</td><td>每周；最关键结果</td></tr>
+          <tr><td>引用率</td><td>AI 引用次数 ÷ 有效监测提问数</td><td>由上两项计算</td><td>每周；横向可比</td></tr>
+          <tr><td>覆盖 AI 平台数</td><td>出现引用的不同 AI 平台数量</td><td>分平台记录</td><td>每月；渠道广度</td></tr>
+          <tr><td>答案占有率 SOV</td><td>本站引用数 ÷ 监测问题中的全部引用数</td><td>由全量记录计算</td><td>每月；相对竞争位置</td></tr>
+        </tbody>
+      </table>
+
+      <div class="layer-caption"><span class="badge p3">D</span><h4>权威与行为层 —— 解决“可信度与真实反馈”</h4></div>
+      <table class="article metric-table">
+        <thead><tr><th style="width:22%">指标</th><th style="width:34%">定义 / 口径</th><th style="width:24%">数据源工具</th><th style="width:20%">频率 / 看什么</th></tr></thead>
+        <tbody>
+          <tr><td>外链域名数</td><td>指向本站的不同根域名数量</td><td>Bing 反向链接 / GSC 链接</td><td>每月；权威增长</td></tr>
+          <tr><td>被转载/引用次数</td><td>内容被外部站点转载或作为出处的次数</td><td>人工 + 链接工具</td><td>每月；内容外溢</td></tr>
+          <tr><td>自然流量与行为</td><td>会话数、滚动深度、停留等使用情况</td><td>Microsoft Clarity（免费）</td><td>每周；内容质量反馈</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:13.5px;color:var(--muted);">说明：C 层若用人工，建议固定一套 15-30 个与你主题相关的标准问题，每周在相同平台、无痕环境下跑，保证口径可比；也可选用 GEO 监测工具自动追踪（部分为付费，按预算决定）。</p>
+    </div>
+  </section>
+
+  <!-- ⑧ 节奏 -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><h2 id="rhythm">⑧ 推进与复盘节奏</h2></div>
+      <p>把体系落到一个最小可复制的周循环，避免“想起来才做”。</p>
+      <table class="article">
+        <thead><tr><th style="width:20%">时间</th><th style="width:42%">动作</th><th style="width:38%">产出</th></tr></thead>
+        <tbody>
+          <tr><td>每周固定 1 天</td><td>发布/更新内容，IndexNow 主动推送</td><td>新 URL 已推送、sitemap 同步</td></tr>
+          <tr><td>同天 30 分钟</td><td>记录四层指标，做 GSC 效果复盘</td><td>看板更新、异常项清单</td></tr>
+          <tr><td>每月 1 次</td><td>主题集群盘点 + AI 引用抽查 + 路线图推进</td><td>内容取舍决策、优先级状态更新</td></tr>
+        </tbody>
+      </table>
+      <div class="callout">
+        实验纪律：一次只改一个变量、改前留基线、给足约 4 周观察期再下结论；指标连续两次复盘无变化，再换动作，而不是频繁推翻。
+      </div>
+      <nav class="article-nav">
+        <a href="notes.html">← 回到学习笔记</a>
+        <a href="index.html">回到首页</a>
+      </nav>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>&copy; 2026 GEO 学习志 · 公开学习，持续更新</div>
+    <div class="footer-links">
+      <a href="notes.html">学习笔记</a>
+      <a href="llms.txt">llms.txt</a>
+      <a href="robots.txt">robots.txt</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
