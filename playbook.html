@@ -38,7 +38,7 @@
       <a href="index.html">首页</a>
       <a href="notes.html">学习笔记</a>
       <a href="playbook.html" class="active">作战手册</a>
-      <a href="index.html#about">关于</a>
+      <a href="about.html">关于</a>
     </nav>
   </div>
 </header>
@@ -106,6 +106,11 @@
           <h4>上线 GEO 作战手册（本页）</h4>
           <p>把过程、路线图、方案分册与指标体系系统化，进入持续迭代阶段。</p>
         </li>
+        <li>
+          <span class="tl-date">2026-12-14 · P1 上线</span>
+          <h4>作者实体与全站结构化信号完善</h4>
+          <p>新增独立作者页与统一 Person 实体，补齐文章页 BreadcrumbList、延伸阅读内链并归档需求文档，P1 技术 GEO 完成。</p>
+        </li>
       </ul>
     </div>
   </section>
@@ -129,7 +134,7 @@
             <h4>让 AI 读懂（技术 GEO）</h4>
             <p>明确“你是谁、讲什么”：实体与 E-E-A-T、结构化数据、语义化分块、内部链接。</p>
           </div>
-          <div class="rm-meta"><span class="status st-doing">进行中</span><br>见效：2-4 周<br><a href="#p1">查看方案 ↓</a></div>
+          <div class="rm-meta"><span class="status st-done">已完成</span><br>见效：2-4 周<br><a href="#p1">查看方案 ↓</a></div>
         </div>
         <div class="rm-card">
           <span class="badge p2">P2</span>
@@ -183,7 +188,7 @@ Sitemap: https://lishizhong94-beep.github.io/geo-blog/sitemap.xml</div>
 
       <!-- P1 SOP -->
       <article class="sop" id="p1">
-        <div class="sop-head"><span class="badge p1">P1</span><h3>让 AI 读懂（技术 GEO）</h3><span class="status st-doing">进行中</span></div>
+        <div class="sop-head"><span class="badge p1">P1</span><h3>让 AI 读懂（技术 GEO）</h3><span class="status st-done">已完成</span></div>
         <p class="goal">目标：让 AI 准确理解“你是谁、页面讲什么、内容之间什么关系”，把实体和结构信号显式告诉模型，降低被误判的概率。</p>
         <ul class="checklist">
           <li>完善“关于/作者”实体：身份、经验背景、专业领域，建立可信的 E-E-A-T 信号</li>
@@ -220,6 +225,38 @@ Sitemap: https://lishizhong94-beep.github.io/geo-blog/sitemap.xml</div>
             <li>用结构化数据校验工具检测，所有 JSON-LD 无报错、字段完整</li>
             <li>任意页面可通过面包屑和内部链接回到首页与相关内容，llms.txt 与实际页面一致</li>
           </ul>
+        </div>
+
+        <p style="margin:20px 0 0;font-size:13.5px;color:var(--muted);">以下为本册对应已上线需求的需求文档（PRD），随上线同步归档：</p>
+        <div class="req-doc">
+          <div class="req-title-bar">需求 P1-001 · 作者实体与全站结构化信号完善 <span>上线日期：2026-12-14　状态：已上线</span></div>
+          <table>
+            <tbody>
+              <tr><th>需求背景</th><td>站点已完成可抓取性地基（P0），但全站作者仅为泛称“GEO 学习者”，无独立作者页，Person 实体分散且字段不完整；文章页只有可视化面包屑、缺 BreadcrumbList 结构化数据；页面间内部链接较弱。AI 与搜索引擎难以判断“谁在为内容负责、是否可信”。</td></tr>
+              <tr><th>需求目标</th><td><ul>
+                <li>建立可被 AI 明确识别的统一作者实体（Person），补齐 E-E-A-T 信号；</li>
+                <li>全站结构化数据无缺漏、无报错，面包屑可被机器读取；</li>
+                <li>通过内链让任意页面可回到首页、作者页与相关内容。</li>
+              </ul></td></tr>
+              <tr><th>改动范围</th><td><ul>
+                <li>新增 <code>about.html</code>：独立作者页（ProfilePage + 完整 Person 实体）；</li>
+                <li>修改 <code>index.html</code>：WebSite 的 publisher 改为引用统一 Person，导航“关于”指向作者页；</li>
+                <li>修改 <code>article.html</code>：author 引用统一 Person，新增 BreadcrumbList，增加“延伸阅读”内链；</li>
+                <li>修改 <code>notes.html / playbook.html</code>：导航“关于”统一指向 about.html；</li>
+                <li>更新 <code>sitemap.xml / llms.txt</code>：加入作者页；</li>
+                <li><code>css/style.css</code>：新增作者页与需求文档样式。</li>
+              </ul></td></tr>
+              <tr><th>结构化数据</th><td>新增 ProfilePage、Person（含 @id、jobTitle、knowsAbout、alumniOf、worksFor）；article 新增 BreadcrumbList；各页面 Person 统一引用 <code>…/#author</code>，避免重复定义。</td></tr>
+              <tr><th>验收标准</th><td><ul>
+                <li>作者页可公开访问，富结果校验工具检测全部 JSON-LD 无报错；</li>
+                <li>每个页面仅一个 H1，标题层级与面包屑完整；</li>
+                <li>导航与内链可在首页、笔记、文章、手册、作者页之间互通；</li>
+                <li>sitemap 与 llms.txt 已包含作者页且地址为真实绝对地址。</li>
+              </ul></td></tr>
+              <tr><th>观察指标</th><td>作者页与文章页的索引状态（GSC）、结构化数据有效项数量、AI 答案中对作者/站点的提及与引用次数（对应指标体系 A 层与 C 层）。</td></tr>
+              <tr><th>后续可选</th><td>当前使用笔名且公司信息已概括；如需进一步强化个人 E-E-A-T，可替换为真实姓名、具体公司与社交链接（Person 的 name、worksFor、sameAs 字段）。</td></tr>
+            </tbody>
+          </table>
         </div>
       </article>
 
