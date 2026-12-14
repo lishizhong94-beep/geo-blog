@@ -174,3 +174,30 @@ img{max-width:100%;display:block;}
   .sop{padding:20px;}
   .pb-hero h1{font-size:29px;}
 }
+
+/* ===== 作者页 about 专用 ===== */
+.profile-hero{display:flex;gap:24px;align-items:center;padding:44px 0 30px;border-bottom:1px solid var(--line);flex-wrap:wrap;}
+.avatar{width:92px;height:92px;border-radius:20px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:42px;font-weight:700;flex:none;}
+.profile-hero h1{font-family:var(--serif);font-size:32px;color:var(--ink);margin:0 0 6px;}
+.profile-hero .jobtitle{color:var(--accent);font-weight:600;font-size:16px;margin:0 0 6px;}
+.profile-hero .oneline{color:var(--muted);font-size:14.5px;margin:0;max-width:560px;}
+.profile-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px 0;}
+.fact-card{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--paper);}
+.fact-card .k{font-size:12.5px;color:var(--muted);letter-spacing:.5px;margin-bottom:6px;}
+.fact-card .v{font-size:15px;color:var(--ink);font-weight:600;}
+.skill-chips{display:flex;flex-wrap:wrap;gap:9px;margin:10px 0 4px;}
+.skill-chips span{font-size:13.5px;color:var(--accent);background:var(--accent-soft);border:1px solid #99f6e4;padding:5px 13px;border-radius:999px;}
+.privacy-note{font-size:13px;color:var(--muted);background:var(--paper);border:1px dashed #cbd5e1;border-radius:10px;padding:12px 16px;margin-top:18px;}
+
+/* ===== SOP 内需求文档 ===== */
+.req-doc{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:18px 0 6px;}
+.req-doc table{margin:0;font-size:14px;table-layout:fixed;}
+.req-doc th{width:130px;background:var(--paper);color:var(--ink);vertical-align:top;}
+.req-doc th,.req-doc td{border:1px solid var(--line);padding:11px 14px;text-align:left;vertical-align:top;}
+.req-doc .req-title-bar{background:var(--accent);color:#fff;padding:12px 18px;font-weight:700;font-size:15px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+.req-doc .req-title-bar span{font-weight:400;font-size:13px;opacity:.9;}
+.req-doc ul{margin:0;padding-left:20px;}
+@media (max-width:680px){
+  .profile-facts{grid-template-columns:1fr;}
+  .req-doc th{width:96px;}
+}
